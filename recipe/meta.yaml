@@ -28,7 +28,7 @@ requirements:
     - pkgconf
   host:
     - python
-    - pip
+    - pip !=26.2,!=26.2.1,!=26.2.2
     - setuptools
     - numpy
     - cython
